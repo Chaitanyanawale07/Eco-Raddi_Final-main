@@ -1,0 +1,56 @@
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+debug.log*
+out.log
+error.log
+
+# Runtime files
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Database files
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+mongodb/
+
+# Build and cache
+dist/
+build/
+.cache/
+coverage/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Debugging
+.nyc_output/
+coverage/
+
+# Temporary files
+tmp/
+temp/
+
+# Docker
+docker-compose.override.yml
+.dockerignore

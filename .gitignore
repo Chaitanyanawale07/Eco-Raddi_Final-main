@@ -1,0 +1,35 @@
+# Environment variables (security-sensitive)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build outputs (for various frontend frameworks)
+.next/         # Next.js
+out/           # Next.js static export
+.cache/        # Caching files (Gatsby, Vue, etc.)
+.nuxt/         # Nuxt.js
+.angular/      # Angular build
+.vite/         # Vite cache
+
+# Lockfiles (only if you prefer not to track them)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# TypeScript build info files
+*.tsbuildinfo
+
+# Lint and format caches
+.eslintcache
+.prettiercache
+
+# Coverage reports (from Jest, Cypress, etc.)
+coverage/
+.nyc_output/
+
+# Temporary files
+tmp/
+temp/
+node_modules

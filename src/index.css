@@ -1,0 +1,155 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 140 30% 99%;
+    --foreground: 142 60% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 142 60% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 142 60% 10%;
+
+    --primary: 142 47% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 40 100% 97%;
+    --secondary-foreground: 30 20% 30%;
+
+    --muted: 142 10% 95%;
+    --muted-foreground: 142 20% 40%;
+
+    --accent: 140 70% 95%;
+    --accent-foreground: 142 60% 25%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 140 10% 90%;
+    --input: 140 10% 90%;
+    --ring: 142 40% 50%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 140 30% 99%;
+    --sidebar-foreground: 142 60% 10%;
+    --sidebar-primary: 142 47% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 140 70% 95%;
+    --sidebar-accent-foreground: 142 60% 25%;
+    --sidebar-border: 140 10% 90%;
+    --sidebar-ring: 142 40% 50%;
+  }
+
+  .dark {
+    --background: 142 60% 5%;
+    --foreground: 140 10% 98%;
+
+    --card: 142 50% 3%;
+    --card-foreground: 140 10% 98%;
+
+    --popover: 142 50% 3%;
+    --popover-foreground: 140 10% 98%;
+
+    --primary: 142 47% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 40 30% 10%;
+    --secondary-foreground: 40 50% 90%;
+
+    --muted: 142 30% 10%;
+    --muted-foreground: 142 20% 70%;
+
+    --accent: 142 30% 15%;
+    --accent-foreground: 140 70% 90%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 142 30% 15%;
+    --input: 142 30% 15%;
+    --ring: 142 40% 50%;
+
+    --sidebar-background: 142 60% 5%;
+    --sidebar-foreground: 140 10% 98%;
+    --sidebar-primary: 142 47% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 142 30% 15%;
+    --sidebar-accent-foreground: 140 70% 90%;
+    --sidebar-border: 142 30% 15%;
+    --sidebar-ring: 142 40% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  .glass-card {
+    @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-sm;
+  }
+
+  .page-transition-wrapper {
+    @apply min-h-screen w-full;
+  }
+
+  .page-enter {
+    @apply animate-fade-in;
+  }
+}
+
+/* Premium feeling scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-primary/30 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-primary/50;
+}
+
+/* Typography enhancements */
+h1, h2, h3, h4, h5, h6 {
+  @apply font-medium tracking-tight;
+}
+
+/* Button hover effects */
+button {
+  @apply transition-all duration-300;
+}
+
+/* Smooth fade-in effect for images */
+img {
+  @apply transition-opacity duration-300;
+}
+
+.img-loading {
+  @apply opacity-0;
+}
+
+.img-loaded {
+  @apply opacity-100;
+}
